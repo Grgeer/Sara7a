@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{font-family:"Cairo",sans-serif;color:#24213a;background:#f5f3fb;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#e9e2ff 0,#f7f5fc 42%,#f5f3fb 100%)}
+.page{max-width:720px;margin:auto;padding:24px 18px 30px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin:4px 0 38px}
+.brand{display:flex;gap:10px;align-items:center;color:#30245d;text-decoration:none;font-size:22px;font-weight:800}
+.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:#6c4cf1;color:white}
+.top-note{font-size:13px;color:#77718d}
+.card{max-width:510px;margin:0 auto;background:white;border:1px solid #eeeaf8;border-radius:25px;padding:34px 32px 30px;box-shadow:0 18px 55px #40307812}
+.avatar{width:76px;height:76px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#8b71ff,#5b3bd5);color:white;font-size:34px;font-weight:800;box-shadow:0 8px 22px #6c4cf133}
+.eyebrow{text-align:center;color:#8b849f;font-size:13px;margin:0}
+h1{text-align:center;margin:0;color:#30245d;font-size:28px}
+.intro{text-align:center;color:#77718d;font-size:14px;margin:5px 0 28px}
+form label{display:block;font-weight:700;font-size:14px;margin:17px 0 7px}
+.optional{font-weight:400;color:#9992aa;font-size:12px}
+input,textarea{width:100%;border:1px solid #e6e1f0;border-radius:12px;background:#fcfbff;padding:13px 14px;font:inherit;font-size:14px;color:#29243d;outline:none;transition:.2s}
+input:focus,textarea:focus{border-color:#8066f5;box-shadow:0 0 0 3px #8066f51c}
+textarea{resize:vertical;min-height:130px}
+.privacy-note{font-size:11px;line-height:1.8;color:#77718d;background:#f7f5fc;border-radius:9px;padding:8px 10px;margin:8px 0 12px}
+.counter{text-align:left;color:#9992aa;font-size:11px;margin-top:4px}
+button{width:100%;border:0;border-radius:12px;margin-top:17px;padding:13px;background:linear-gradient(100deg,#7658f2,#5b3bd5);color:#fff;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 7px 18px #6c4cf12b;transition:transform .15s,opacity .15s}
+button:hover{transform:translateY(-1px)}
+button:disabled{opacity:.6;cursor:wait;transform:none}
+.status{text-align:center;font-size:13px;min-height:22px;margin:12px 0 0;color:#23845a}
+.status.error{color:#c23d55}
+footer{text-align:center;color:#9992aa;font-size:12px;margin:25px 0}
+@media(max-width:520px){.page{padding:18px 13px}.topbar{margin-bottom:25px}.card{padding:27px 20px;border-radius:20px}.top-note{font-size:11px}}

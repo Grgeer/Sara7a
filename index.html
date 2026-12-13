@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6c4cf1">
+  <title>صراحة — ابعت رسالة بصراحة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="الرئيسية"><span class="brand-mark">ص</span> صراحة</a>
+      <span class="top-note">مساحة للكلام بصراحة</span>
+    </header>
+
+    <section class="card">
+      <div class="avatar">أ</div>
+      <p class="eyebrow">رسالة إلى</p>
+      <h1 id="profile-name">أمير</h1>
+      <p class="intro">اترك رسالة بصراحة واحترام. رأيك يهم!</p>
+
+      <form id="message-form">
+        <label for="sender-name">اسمك <span class="optional">(اختياري)</span></label>
+        <input id="sender-name" name="senderName" type="text" maxlength="60"
+               placeholder="اكتب اسمك" autocomplete="name">
+
+        <p class="privacy-note">اسمك لن يظهر للزوار الآخرين، لكن صاحب الحساب يستطيع الاطلاع عليه.</p>
+
+        <label for="message">رسالتك</label>
+        <textarea id="message" name="message" maxlength="1000" rows="5"
+                  placeholder="اكتب رسالتك هنا..." required></textarea>
+        <div class="counter"><span id="count">0</span>/1000</div>
+
+        <button id="send-button" type="submit">إرسال الرسالة</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <footer>استخدم الموقع باحترام، ولا تشارك معلوماتك الشخصية.</footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
